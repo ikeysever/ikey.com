@@ -1,0 +1,265 @@
+{
+  "pages": [
+    {
+      "file": "mobile/index.png",
+      "width": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "title": "首頁｜iKey V3.1",
+      "documentHeight": 2495,
+      "viewportHeight": 844
+    },
+    {
+      "file": "mobile/concept.png",
+      "width": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "title": "創作理念｜iKey V3.1",
+      "documentHeight": 1660,
+      "viewportHeight": 844
+    },
+    {
+      "file": "mobile/system.png",
+      "width": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "title": "系統介紹｜iKey V3.1",
+      "documentHeight": 1660,
+      "viewportHeight": 844
+    },
+    {
+      "file": "mobile/hardware.png",
+      "width": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "title": "硬體設計｜iKey V3.1",
+      "documentHeight": 1691,
+      "viewportHeight": 844
+    },
+    {
+      "file": "mobile/software.png",
+      "width": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "title": "軟體設計｜iKey V3.1",
+      "documentHeight": 1660,
+      "viewportHeight": 844
+    },
+    {
+      "file": "mobile/workflow.png",
+      "width": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "title": "操作流程｜iKey V3.1",
+      "documentHeight": 1660,
+      "viewportHeight": 844
+    },
+    {
+      "file": "mobile/showcase.png",
+      "width": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "title": "成果展示｜iKey V3.1",
+      "documentHeight": 1660,
+      "viewportHeight": 844
+    },
+    {
+      "file": "mobile/history.png",
+      "width": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "title": "開發歷程｜iKey V3.1",
+      "documentHeight": 1687,
+      "viewportHeight": 844
+    },
+    {
+      "file": "mobile/demo.png",
+      "width": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "title": "模擬操作｜iKey V3.1",
+      "documentHeight": 1928,
+      "viewportHeight": 844
+    },
+    {
+      "file": "tablet/index.png",
+      "width": 768,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "title": "首頁｜iKey V3.1",
+      "documentHeight": 1841,
+      "viewportHeight": 1024
+    },
+    {
+      "file": "tablet/concept.png",
+      "width": 768,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "title": "創作理念｜iKey V3.1",
+      "documentHeight": 1234,
+      "viewportHeight": 1024
+    },
+    {
+      "file": "tablet/system.png",
+      "width": 768,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "title": "系統介紹｜iKey V3.1",
+      "documentHeight": 1172,
+      "viewportHeight": 1024
+    },
+    {
+      "file": "tablet/hardware.png",
+      "width": 768,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "title": "硬體設計｜iKey V3.1",
+      "documentHeight": 1229,
+      "viewportHeight": 1024
+    },
+    {
+      "file": "tablet/software.png",
+      "width": 768,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "title": "軟體設計｜iKey V3.1",
+      "documentHeight": 1265,
+      "viewportHeight": 1024
+    },
+    {
+      "file": "tablet/workflow.png",
+      "width": 768,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "title": "操作流程｜iKey V3.1",
+      "documentHeight": 1265,
+      "viewportHeight": 1024
+    },
+    {
+      "file": "tablet/showcase.png",
+      "width": 768,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "title": "成果展示｜iKey V3.1",
+      "documentHeight": 1172,
+      "viewportHeight": 1024
+    },
+    {
+      "file": "tablet/history.png",
+      "width": 768,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "title": "開發歷程｜iKey V3.1",
+      "documentHeight": 1253,
+      "viewportHeight": 1024
+    },
+    {
+      "file": "tablet/demo.png",
+      "width": 768,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "title": "模擬操作｜iKey V3.1",
+      "documentHeight": 1509,
+      "viewportHeight": 1024
+    },
+    {
+      "file": "desktop/index.png",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "title": "首頁｜iKey V3.1",
+      "documentHeight": 1758,
+      "viewportHeight": 900
+    },
+    {
+      "file": "desktop/concept.png",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "title": "創作理念｜iKey V3.1",
+      "documentHeight": 1251,
+      "viewportHeight": 900
+    },
+    {
+      "file": "desktop/system.png",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "title": "系統介紹｜iKey V3.1",
+      "documentHeight": 1251,
+      "viewportHeight": 900
+    },
+    {
+      "file": "desktop/hardware.png",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "title": "硬體設計｜iKey V3.1",
+      "documentHeight": 1251,
+      "viewportHeight": 900
+    },
+    {
+      "file": "desktop/software.png",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "title": "軟體設計｜iKey V3.1",
+      "documentHeight": 1251,
+      "viewportHeight": 900
+    },
+    {
+      "file": "desktop/workflow.png",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "title": "操作流程｜iKey V3.1",
+      "documentHeight": 1251,
+      "viewportHeight": 900
+    },
+    {
+      "file": "desktop/showcase.png",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "title": "成果展示｜iKey V3.1",
+      "documentHeight": 1251,
+      "viewportHeight": 900
+    },
+    {
+      "file": "desktop/history.png",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "title": "開發歷程｜iKey V3.1",
+      "documentHeight": 1278,
+      "viewportHeight": 900
+    },
+    {
+      "file": "desktop/demo.png",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "title": "模擬操作｜iKey V3.1",
+      "documentHeight": 1509,
+      "viewportHeight": 900
+    }
+  ],
+  "interactions": [
+    "mobile-menu.png",
+    "home-animation-01.png",
+    "home-animation-02.png",
+    "home-animation-03.png",
+    "web-login.png",
+    "web-welcome.png",
+    "web-home.png",
+    "web-device-selection.png",
+    "web-permission.png",
+    "web-unlock-result.png",
+    "ibox-open.png",
+    "ibox-locked.png",
+    "line-chat.png",
+    "line-device-selection.png",
+    "line-unlock-result.png"
+  ],
+  "errors": []
+}
