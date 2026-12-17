@@ -1,0 +1,24 @@
+from pathlib import Path
+from html import escape
+pages=[('index','首頁'),('concept','創作理念'),('system','系統介紹'),('hardware','硬體設計'),('software','軟體設計'),('workflow','操作流程'),('showcase','成果展示'),('history','開發歷程'),('demo','模擬操作')]
+data={
+'index':('小改裝，<br>大智慧。','讓既有設備與智慧管理相遇。iKey V3.1 智慧鑰匙倉儲管理系統，以模組化改裝探索更便利的管理方式。','從既有設備出發','保留熟悉的使用場域，透過模組連接操作介面、權限與設備。', [('01','Web 操作','從網頁進入系統，體驗快速開鎖與管理流程。'),('02','LINE 整合','透過熟悉的通訊介面探索操作流程。'),('03','iBOX 模組','以模組化概念連接實體設備與數位管理。')]),
+'concept':('從一把鑰匙，<br>重新思考管理。','既有設備仍有使用價值。以小型模組化改裝，探索設備升級的另一種可能。','為什麼選擇改裝？','管理方式改變時，不一定要全面替換設備。iKey 的核心理念是讓既有設備延續使用，並加入智慧管理的可能性。',[('01','保留既有設備','以現場既有條件作為設計起點。'),('02','模組化改裝','將智慧控制融入原有使用環境。'),('03','連結管理','把實體操作與數位流程串接。')]),
+'system':('一套系統，<br>連結實體與數位。','Web、LINE 與 iBOX 共同構成操作、管理與設備之間的連結。','系統架構','使用者透過介面提出操作，系統處理身分與權限，再與設備協作。展示中心使用完全獨立的虛擬資料。',[('01','Web','提供網頁操作與管理介面。'),('02','LINE','結合通訊介面與通知。'),('03','iBOX','連結實體設備的控制模組。')]),
+'hardware':('讓既有設備，<br>迎接新的可能。','iBOX 以模組化改裝為核心，將智慧控制帶入實體場域。','模組與設備','實體設備、控制模組與數位介面共同構成系統。本頁不推測未核實的零件型號、電氣規格或安裝細節。',[('01','既有櫃體','延續現有設備的使用。'),('02','iBOX 模組','作為實體設備與系統的連結。'),('03','狀態回饋','以互動展示理解鎖定與開啟。')]),
+'software':('從操作到權限，<br>讓流程彼此連結。','軟體將使用者介面、服務與資料管理串接起來。','軟體架構','正式儲存庫記載服務由 Render 部署，資料儲存使用 Supabase，並包含 LINE 整合。展示網站不使用正式服務或正式資料。',[('01','操作介面','以網頁與 LINE 提供互動入口。'),('02','服務與權限','由服務端處理驗證與操作流程。'),('03','資料管理','正式服務使用 Supabase 儲存資料。')]),
+'workflow':('每一步操作，<br>都更清楚。','從登入、裝置選擇到權限驗證，以流程理解系統如何連結設備。','操作流程','以下為概念性的流程介紹；展示中心提供獨立的虛擬操作。',[('01','登入與選擇','進入操作介面並選擇裝置。'),('02','權限驗證','依操作情境進行權限確認。'),('03','狀態與紀錄','顯示操作結果，保留管理脈絡。')]),
+'showcase':('讓構想，<br>走進真實場景。','從實體設備到操作介面，探索 iKey 的成果展示。','體驗系統連動','先透過虛擬展示中心了解操作與設備之間的關係。實體照片、影片與競賽紀錄待取得可公開且可核實的素材後補充。',[('01','Web 體驗','模擬網頁操作。'),('02','LINE 體驗','模擬聊天室互動。'),('03','設備展示','觀察虛擬櫃體狀態。')]),
+'history':('持續探索，<br>持續演進。','iKey 從早期構想持續發展至 V3.1。','版本歷程','目前僅能確認版本名稱與現行 V3.1；各版設計變更與時間點待正式資料核實後補充。',[('01','V1.0／V2.0','版本里程碑資料待補。'),('02','V3.0','正式儲存庫保留 3.0 歡迎動畫。'),('03','V3.1','現行正式儲存庫標示 iKey 3.1。')]),
+'demo':('在這裡，<br>安心體驗。','用獨立虛擬資料探索 Web、LINE 與 iBOX 的連動。所有操作都不會控制真實設備。','虛擬展示中心','選擇操作入口，依照畫面步驟完成模擬。',[])}
+nav=lambda cur:''.join(f'<a href="{p}.html"'+(' aria-current="page"' if p==cur else '')+f'><span>{i:02}</span>{n}</a>' for i,(p,n) in enumerate(pages,1))
+for p,n in pages:
+ title,desc,heading,lead,cards=data[p]
+ cardhtml=''.join(f'<article class="card"><span class="number">{num} / IKEY</span><h3>{h}</h3><p>{d}</p></article>' for num,h,d in cards)
+ body=f'<section class="hero"><div class="wrap"><div class="hero-content"><div class="eyebrow">iKey V3.1 · 智慧鑰匙倉儲管理系統</div><h1>{title}</h1><p>{desc}</p><a class="button" href="demo.html">立即體驗 →</a><a class="button secondary" href="system.html">認識 iKey</a></div></div></section><section><div class="wrap"><div class="eyebrow">{p} / 介紹</div><h2 class="section-title">{heading}</h2><p class="lead">{lead}</p>'
+ if p=='demo': body+='''<div class="demo-grid"><div class="panel"><div class="tabs" role="tablist"><button id="web" role="tab" aria-selected="true">Web 模擬</button><button id="line" role="tab" aria-selected="false">LINE 模擬</button></div><div id="screen" class="status" aria-live="polite"></div><button id="next" class="action">開始模擬登入</button> <button id="reset" class="tabs-button">重新開始</button><p id="log">尚無虛擬操作紀錄。</p></div><div class="panel"><div class="eyebrow">iBOX / 虛擬裝置</div><div class="cabinet" id="cabinet"><div class="door"><div class="module">iBOX <i class="led"></i></div></div></div><p id="lock-status">● 鎖定中</p><small>示意動畫，非實際產品外觀。</small></div></div>'''
+ else: body+=f'<div class="cards">{cardhtml}</div>'
+ body+='</div></section>'
+ if p=='index':body+='<section class="dark"><div class="wrap split"><div><div class="eyebrow">THE IDEA</div><h2 class="section-title">保留原有，<br>創造更多可能。</h2><p>智慧化不必從零開始。從設備到介面，讓每一次操作更有脈絡。</p><a href="concept.html" class="button secondary">了解創作理念 →</a></div><div class="visual"><iframe src="welcome-demo.html" title="iKey 3.0 鎖頭品牌動畫" loading="lazy"></iframe></div></div></section>'
+ html=f'''<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#10233c"><title>{n}｜iKey V3.1</title><link rel="stylesheet" href="css/site.css"><link rel="manifest" href="manifest.webmanifest"><script defer src="js/site.js"></script>{'<script defer src="js/demo.js"></script>' if p=='demo' else ''}</head><body><header class="topbar"><a class="brand" href="index.html">iKey</a><button id="menu" aria-label="開啟導覽" aria-expanded="false">☰</button></header><aside id="sidebar"><a class="brand" href="index.html">iKey<small>SMART KEY MANAGEMENT</small></a><nav class="nav" aria-label="主要導覽">{nav(p)}</nav></aside><main>{body}<footer>iKey V3.1 · 智慧鑰匙倉儲管理系統<br>小改裝，大智慧。　｜　本網站為獨立介紹與虛擬展示。</footer></main><nav class="mobilebar" aria-label="快捷導覽"><a href="index.html">首頁</a><a href="system.html">系統介紹</a><a href="demo.html">立即體驗</a></nav></body></html>'''
+ Path(p+'.html').write_text(html)
