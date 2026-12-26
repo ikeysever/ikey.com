@@ -58,3 +58,13 @@ section:not(.hero) .eyebrow{color:#0477a9}.cards{gap:16px}.card{box-shadow:0 12p
 .hotspot.shell{left:62%;top:68%}
 main>section{transition:background-color .6s ease,color .6s ease}main>section:has(#screen iframe){background:#0b1220;color:#f8fafc}main>section:has(#screen iframe) .lead{color:#c3d4e2}main>section:has(#screen iframe) .demo-grid .panel:has(#screen iframe){background:transparent;border-color:transparent}main>section:has(#screen iframe) .status:has(iframe){background:transparent}main>section:has(#screen iframe) .scenario-label{color:#b7c9d8}main>section:has(#screen iframe) .panel:not(:has(iframe)){background:#152b43;color:#e6f2fa;border-color:#34526d}
 .review-outcomes{display:flex;align-items:center;gap:8px;width:100%;margin:10px 0;color:#526176;font-size:12px}.review-outcomes button{flex:1;padding:8px;font-size:12px;border-color:#d5aeb3;color:#8d343f}.review-outcomes span{white-space:nowrap}
+
+/* Compact homepage and neutral resource tiles */
+#downloads{background:#e9edf1!important}
+#downloads .wrap>div>div{background:linear-gradient(145deg,#65717d,#424d59)!important;border-color:#74808c!important}
+.home-hero .home-wrap{min-height:0!important;padding-block:24px!important;gap:24px!important}
+.home-hero .brand-stage{max-width:360px}
+.home-hero h1{font-size:clamp(34px,5vw,58px);margin:8px 0;line-height:1.12}
+.home-hero .hero-content>p:last-of-type{margin:8px 0;line-height:1.5}
+.home-hero .button{margin-top:8px;padding:9px 14px}
+@media(max-width:760px){.home-hero .home-wrap{padding-block:12px 20px!important;gap:4px!important}.home-hero .brand-stage{width:min(72%,250px);aspect-ratio:540/340}.home-hero h1{font-size:clamp(32px,8vw,44px)}.home-hero h1 br{display:none}.home-hero .hero-system{margin:4px 0}.home-hero .hero-content>p:last-of-type{font-size:14px}.home-hero .button{font-size:13px;padding:8px 10px}}
