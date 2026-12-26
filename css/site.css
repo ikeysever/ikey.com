@@ -101,3 +101,12 @@ main>section{transition:background-color .6s ease,color .6s ease}main>section:ha
 #downloads+section{padding-top:12px!important;margin-top:0!important}
 #downloads+section>.wrap{padding-top:0!important;margin-top:0!important}
 }
+
+/* Smooth two-sided 3D cards */
+.flip-inner{transition:transform .62s cubic-bezier(.45,0,.25,1);transform-style:preserve-3d;-webkit-transform-style:preserve-3d}
+.flip-face{backface-visibility:hidden;-webkit-backface-visibility:hidden;visibility:visible!important;align-self:stretch}
+.flip-front{transform:rotateY(0deg) translateZ(.1px)}
+.flip-back{transform:rotateY(180deg) translateZ(.1px)}
+.flip-details{padding-inline-start:1.2em;margin:10px 0 0;line-height:1.65;font-size:.9em;color:inherit}
+.flip-details li::marker{color:#0284c7}
+@media(prefers-reduced-motion:reduce){.flip-inner{transition:none}}
