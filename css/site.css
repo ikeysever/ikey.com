@@ -129,3 +129,6 @@ main>section{transition:background-color .6s ease,color .6s ease}main>section:ha
 @font-face{font-family:Welcome;src:url('../welcome-assets/welcome-text-subset.ttf')}@font-face{font-family:ProjectTitle;src:url('../welcome-assets/project-title-subset.ttf')}
 
 @media(max-width:900px){.home-hero .brand-stage canvas{transform:translateX(12px)}}
+
+/* Gentle background key drift, shared by desktop and mobile. */
+@media(prefers-reduced-motion:no-preference){.hero-art .key-motif{animation:key-glow 4s ease-in-out infinite alternate,key-float 10s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes key-float{0%,100%{transform:translate(0,0)}25%{transform:translate(5px,-7px)}50%{transform:translate(0,0)}75%{transform:translate(-5px,7px)}}}
