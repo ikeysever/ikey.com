@@ -28,7 +28,8 @@ if(time>=5.25)dot(cx+radius*.61,cy-radius*.66,3.3,G,p(time,5.25,.25));
 if(morph>0)padlock(finalX+28,finalY-29,.85,0,morph);
 }
 
-let elapsed=0,startTime;const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-function frame(now){if(startTime===undefined)startTime=now;elapsed=Math.min(7.2,(now-startTime)/1000);draw(elapsed);canvas.dataset.playing=elapsed<7.2?'true':'complete';if(elapsed<7.2)requestAnimationFrame(frame)}
+let elapsed=0,startTime,raf=0;const reduced=matchMedia('(prefers-reduced-motion: reduce)');const PLAY=7.2,HOLD=.8,FADE=.65,PAUSE=.2,CYCLE=PLAY+HOLD+FADE+PAUSE;
+function frame(now){if(startTime===undefined)startTime=now;const phase=((now-startTime)/1000)%CYCLE;elapsed=Math.min(PLAY,phase);draw(elapsed);canvas.style.opacity=String(phase<PLAY+HOLD?1:1-clamp((phase-PLAY-HOLD)/FADE));canvas.dataset.playing='true';raf=requestAnimationFrame(frame)}
 function redraw(){draw(elapsed)}
-window.addEventListener('resize',redraw);if(reduced.matches){elapsed=7.2;draw(elapsed);canvas.dataset.playing='complete'}else requestAnimationFrame(frame);
+function reset(){cancelAnimationFrame(raf);startTime=undefined;canvas.style.opacity='1';if(reduced.matches){elapsed=PLAY;draw(elapsed);canvas.dataset.playing='complete'}else raf=requestAnimationFrame(frame)}
+window.addEventListener('resize',redraw);reduced.addEventListener('change',reset);reset();
