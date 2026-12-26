@@ -60,8 +60,6 @@ main>section{transition:background-color .6s ease,color .6s ease}main>section:ha
 .review-outcomes{display:flex;align-items:center;gap:8px;width:100%;margin:10px 0;color:#526176;font-size:12px}.review-outcomes button{flex:1;padding:8px;font-size:12px;border-color:#d5aeb3;color:#8d343f}.review-outcomes span{white-space:nowrap}
 
 /* Compact homepage and neutral resource tiles */
-#downloads{background:#e9edf1!important}
-#downloads .wrap>div>div{background:linear-gradient(145deg,#65717d,#424d59)!important;border-color:#74808c!important}
 .home-hero .home-wrap{min-height:0!important;padding-block:24px!important;gap:24px!important}
 .home-hero .brand-stage{max-width:360px}
 .home-hero h1{font-size:clamp(34px,5vw,58px);margin:8px 0;line-height:1.12}
