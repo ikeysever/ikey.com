@@ -135,3 +135,17 @@ main>section{transition:background-color .6s ease,color .6s ease}main>section:ha
 
 /* V35: stable interactive geometry without removing decorative motion. */
 html{scrollbar-gutter:stable} .wrap,.panel,.detail,.card,.flip-inner,.hero-content,.demo-grid>*{min-width:0} .detail,.panel,.flip-face{overflow-wrap:anywhere} .demo-grid{align-items:start} #screen{min-height:300px;box-sizing:border-box} #screen iframe{display:block;height:260px} .stepper button,.architecture button,.chat-menu button,.action,.button{animation:none} .flip-toggle{min-height:44px;align-self:start} .flip-inner{grid-template-columns:minmax(0,1fr)} .flip-face{min-width:0} .panel select{max-width:100%} #log{min-height:3.4em;overflow-wrap:anywhere} .cabinet{max-width:calc(100% - 36px)} #photo-large{object-fit:contain} @media(max-width:760px){html{scrollbar-gutter:auto}.panel,.detail{padding:clamp(14px,4vw,24px)}#screen{min-height:300px}.stepper,.architecture{gap:8px}.stepper button,.architecture button{max-width:100%;white-space:normal}.mobilebar{padding-bottom:env(safe-area-inset-bottom);height:calc(56px + env(safe-area-inset-bottom))}main{padding-bottom:env(safe-area-inset-bottom)}}
+
+/* V36: interactive flow, animated connectors without geometry changes */
+.process-map{--flow-ink:#54a4c9;--flow-active:#0284c7}
+.process-map button{position:relative;transition:background .25s,color .25s,box-shadow .25s,border-color .25s;min-height:58px}
+.process-map button[aria-pressed=true]{box-shadow:0 5px 18px #0284c735}
+.process-map button:focus-visible{outline:2px solid #0284c7;outline-offset:3px}
+.process-map .process-stem{position:relative}
+.process-map .process-stem::after{content:'';position:absolute;left:-3px;top:0;width:4px;height:9px;border-radius:8px;background:#38bdf8;box-shadow:0 0 7px #38bdf8}
+.process-map .process-branch::after{pointer-events:none}
+.process-map[data-route=quick] .process-branch>div:first-child::after,.process-map[data-route=schedule] .process-branch>div:last-child::after{border-color:#0284c7;border-width:3px}
+.process-map .review-outcomes button{min-height:40px}
+.process-map[data-route=denied] .review-outcomes button[aria-pressed=true]{background:#8d343f;border-color:#8d343f;color:white}
+@media(prefers-reduced-motion:no-preference){.process-map .process-stem::after{animation:process-flow 2.4s linear infinite}.process-map .process-branch .process-stem::after{animation-delay:-.8s}.process-map button[aria-pressed=true]{animation:process-selected 3s ease-in-out infinite}@keyframes process-flow{0%{transform:translateY(0);opacity:0}20%,75%{opacity:1}100%{transform:translateY(23px);opacity:0}}@keyframes process-selected{50%{box-shadow:0 5px 22px #0284c755}}@media(hover:hover){.process-map button:hover{box-shadow:0 5px 16px #0284c72e;border-color:#0284c7}}}
+@media(max-width:760px){.process-map button{min-height:54px}.process-map .review-outcomes{flex-wrap:wrap;justify-content:center}.process-map .review-outcomes button{flex-basis:100%}}
