@@ -112,3 +112,5 @@ main>section{transition:background-color .6s ease,color .6s ease}main>section:ha
 @media(prefers-reduced-motion:reduce){.flip-inner{transition:none}}
 
 .brand-stage{position:relative;pointer-events:auto!important}.brand-sound{position:absolute;top:4px;right:4px;z-index:5;width:36px;height:36px;border:1px solid #67e8f966;border-radius:50%;background:#10233cbb;color:#fff;cursor:pointer;opacity:0;transition:opacity .2s;display:grid;place-items:center;padding:0}.brand-stage:hover .brand-sound,.brand-stage:focus-within .brand-sound{opacity:1}.brand-sound:focus-visible{outline:2px solid #67e8f9}@media(hover:none),(pointer:coarse){.brand-sound{opacity:1}.brand-stage canvas{cursor:pointer;pointer-events:auto!important}}
+
+.brand-sound{width:28px;height:28px;color:#67e8f9;background:#10233c80;border-color:#67e8f944;box-sizing:border-box}.brand-sound svg{display:block;width:16px;height:16px;pointer-events:none}.brand-sound:hover{background:#173b56;border-color:#67e8f9}@media(pointer:coarse){.brand-sound::after{content:"";position:absolute;inset:-8px}}
