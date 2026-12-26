@@ -84,3 +84,6 @@ main>section{transition:background-color .6s ease,color .6s ease}main>section:ha
 #downloads .section-title{font-size:22px!important;margin-bottom:10px!important}
 #downloads .eyebrow{font-size:10px!important;margin-bottom:3px!important}
 }
+
+.resource-shortcut{transition:transform .2s,box-shadow .2s}.resource-shortcut:hover,.resource-shortcut:focus-visible{transform:translateY(-2px);box-shadow:0 4px 16px #38bdf840}.resource-shortcut:focus-visible{outline:2px solid #38bdf8;outline-offset:2px}
+@media(max-width:900px){.home-hero .home-wrap{grid-template-columns:minmax(0,1fr) minmax(0,42%)!important;gap:0!important;isolation:isolate}.home-hero .hero-content{grid-column:1;grid-row:1;z-index:2}.home-hero .brand-stage{grid-column:2;grid-row:1;width:125%!important;max-width:230px!important;aspect-ratio:540/340;justify-self:end;margin-left:-18%;pointer-events:none;z-index:1;opacity:.85}.home-hero .hero-content>p:last-of-type{max-width:100%}.resource-shortcut{min-height:82px!important;padding:7px 3px!important;gap:4px!important}.resource-shortcut svg{width:25px!important}}
