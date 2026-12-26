@@ -122,3 +122,6 @@ main>section{transition:background-color .6s ease,color .6s ease}main>section:ha
 /* Welcome caption belongs below the animation */
 .mobile-welcome{display:none!important}.brand-welcome{display:none}
 @media(max-width:900px){.home-hero .home-wrap{grid-template-rows:auto!important}.home-hero .hero-content,.home-hero .brand-stage{grid-row:1!important}.home-hero .brand-welcome{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;color:#fff;font-size:clamp(12px,3.5vw,17px);line-height:1.35;position:relative;margin-top:4px}.brand-welcome::before{content:"";width:58%;height:1px;background:#a6c0d280;margin-bottom:5px}.brand-welcome small{font-size:clamp(10px,2.7vw,13px);color:#b8cddd}.home-hero .brand-stage{aspect-ratio:auto!important}.home-hero .brand-stage canvas{display:block;width:100%;height:auto;aspect-ratio:540/340}}
+
+.brand-welcome,.mobile-welcome{display:none!important}
+.home-hero .brand-stage canvas{aspect-ratio:1!important;height:auto!important}
