@@ -125,3 +125,5 @@ main>section{transition:background-color .6s ease,color .6s ease}main>section:ha
 
 .brand-welcome,.mobile-welcome{display:none!important}
 .home-hero .brand-stage canvas{aspect-ratio:1!important;height:auto!important}
+
+@font-face{font-family:Welcome;src:url('../welcome-assets/welcome-text-subset.ttf')}@font-face{font-family:ProjectTitle;src:url('../welcome-assets/project-title-subset.ttf')}
